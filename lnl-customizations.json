@@ -1,0 +1,38 @@
+{
+  "branch": "old-commands",
+  "selection": [
+    "no_auth",
+    "now_line",
+    "profiles"
+  ],
+  "installed": [
+    {
+      "name": "no_auth",
+      "file": "no_auth/no_auth.patch",
+      "provides": [
+        "no_auth"
+      ]
+    },
+    {
+      "name": "now_line",
+      "file": "now_line/now_line.patch",
+      "provides": [
+        "now_line"
+      ]
+    },
+    {
+      "name": "profiles",
+      "file": "profiles/profiles.patch",
+      "provides": [
+        "profiles"
+      ]
+    }
+  ],
+  "files": [
+    "patches/lnl-01-no_auth.patch",
+    "patches/lnl-02-now_line.patch",
+    "patches/lnl-03-profiles.patch"
+  ],
+  "builder_commit": "edea574371737916ac07c436c10f8c91f102bc17",
+  "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
+}
