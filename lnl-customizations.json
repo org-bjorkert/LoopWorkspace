@@ -2,8 +2,7 @@
   "branch": "old-commands",
   "selection": [
     "no_auth",
-    "profiles",
-    "basal_lock"
+    "profiles"
   ],
   "installed": [
     {
@@ -19,19 +18,11 @@
       "provides": [
         "profiles"
       ]
-    },
-    {
-      "name": "basal_lock",
-      "file": "basal_lock/basal_lock.patch",
-      "provides": [
-        "basal_lock"
-      ]
     }
   ],
   "files": [
     "patches/lnl-01-no_auth.patch",
-    "patches/lnl-02-profiles.patch",
-    "patches/lnl-03-basal_lock.patch"
+    "patches/lnl-02-profiles.patch"
   ],
   "builder_commit": "dc6b895b73508e9e18f8589a9a490bf444d000da",
   "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
