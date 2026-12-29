@@ -2,8 +2,8 @@
   "branch": "old-commands",
   "selection": [
     "no_auth",
-    "now_line",
-    "profiles"
+    "profiles",
+    "basal_lock"
   ],
   "installed": [
     {
@@ -14,25 +14,25 @@
       ]
     },
     {
-      "name": "now_line",
-      "file": "now_line/now_line.patch",
-      "provides": [
-        "now_line"
-      ]
-    },
-    {
       "name": "profiles",
       "file": "profiles/profiles.patch",
       "provides": [
         "profiles"
       ]
+    },
+    {
+      "name": "basal_lock",
+      "file": "basal_lock/basal_lock.patch",
+      "provides": [
+        "basal_lock"
+      ]
     }
   ],
   "files": [
     "patches/lnl-01-no_auth.patch",
-    "patches/lnl-02-now_line.patch",
-    "patches/lnl-03-profiles.patch"
+    "patches/lnl-02-profiles.patch",
+    "patches/lnl-03-basal_lock.patch"
   ],
-  "builder_commit": "edea574371737916ac07c436c10f8c91f102bc17",
+  "builder_commit": "f17be0020c177f13435f879b8d29967a70010ebb",
   "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
 }
