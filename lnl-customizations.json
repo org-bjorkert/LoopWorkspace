@@ -1,0 +1,38 @@
+{
+  "branch": "main",
+  "selection": [
+    "no_auth",
+    "profiles",
+    "basal_lock"
+  ],
+  "installed": [
+    {
+      "name": "no_auth",
+      "file": "no_auth/no_auth.patch",
+      "provides": [
+        "no_auth"
+      ]
+    },
+    {
+      "name": "profiles",
+      "file": "profiles/profiles.patch",
+      "provides": [
+        "profiles"
+      ]
+    },
+    {
+      "name": "basal_lock",
+      "file": "basal_lock/basal_lock.patch",
+      "provides": [
+        "basal_lock"
+      ]
+    }
+  ],
+  "files": [
+    "patches/lnl-01-no_auth.patch",
+    "patches/lnl-02-profiles.patch",
+    "patches/lnl-03-basal_lock.patch"
+  ],
+  "builder_commit": "ffaf0810784b5cce018476481e899520f8a7916d",
+  "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
+}
