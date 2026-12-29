@@ -3,7 +3,6 @@
   "selection": [
     "no_auth",
     "profiles",
-    "basal_lock",
     "negative_insulin"
   ],
   "installed": [
@@ -22,13 +21,6 @@
       ]
     },
     {
-      "name": "basal_lock",
-      "file": "basal_lock/basal_lock.patch",
-      "provides": [
-        "basal_lock"
-      ]
-    },
-    {
       "name": "negative_insulin",
       "file": "negative_insulin/main380_negative_insulin.patch",
       "provides": [
@@ -39,8 +31,7 @@
   "files": [
     "patches/lnl-01-no_auth.patch",
     "patches/lnl-02-profiles.patch",
-    "patches/lnl-03-basal_lock.patch",
-    "patches/lnl-04-negative_insulin.patch"
+    "patches/lnl-03-negative_insulin.patch"
   ],
   "builder_commit": "edea574371737916ac07c436c10f8c91f102bc17",
   "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
