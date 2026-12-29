@@ -33,6 +33,6 @@
     "patches/lnl-02-profiles.patch",
     "patches/lnl-03-basal_lock.patch"
   ],
-  "builder_commit": "ffaf0810784b5cce018476481e899520f8a7916d",
+  "builder_commit": "7fd85d952b5bd4c8ec60b45309ea850a2bc46d0e",
   "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
 }
